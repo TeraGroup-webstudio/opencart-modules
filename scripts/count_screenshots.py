@@ -17,7 +17,7 @@ IMAGE_EXTS = {'.png', '.jpg', '.jpeg', '.gif', '.webp'}
 
 
 def count_screenshots(folder: Path) -> int:
-    if not folder.exists():
+    if not folder.is_dir():
         return 0
 
     settings_dir = folder / 'Налаштування'
